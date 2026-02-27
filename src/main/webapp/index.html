@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Two Numbers</title>
+    <script>
+        function addNumbers() {
+            var num1 = parseInt(document.getElementById("num1").value);
+            var num2 = parseInt(document.getElementById("num2").value);
+
+            if (isNaN(num1) || isNaN(num2)) {
+                document.getElementById("result").innerHTML = "Please enter valid numbers!";
+            } else {
+                var sum = num1 + num2;
+                document.getElementById("result").innerHTML = "Sum is: " + sum;
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Add Two Numbers</h2>
+
+    <label>Enter First Number:</label>
+    <input type="text" id="num1"><br><br>
+
+    <label>Enter Second Number:</label>
+    <input type="text" id="num2"><br><br>
+
+    <button onclick="addNumbers()">Add</button>
+
+    <h3 id="result"></h3>
+
+</body>
+</html>
